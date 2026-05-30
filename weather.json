@@ -1,0 +1,15 @@
+{
+  "name": "Hyderabad",
+  "main": {
+    "temp": 31,
+    "humidity": 58
+  },
+  "wind": {
+    "speed": 5.2
+  },
+  "weather": [
+    {
+      "main": "Clouds"
+    }
+  ]
+}
